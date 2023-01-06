@@ -1,3 +1,3 @@
-Welcome to the group19_project wiki!
+Welcome to my android studio account manager app!
 
 
