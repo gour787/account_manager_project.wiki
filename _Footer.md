@@ -22,7 +22,7 @@ The features that must be available for each user are outlined below.
 | Delete accounts of instructors and students. | |
 
 ### INSTRUCTOR
-| Feature |
+| Feature | Description |
 | --- | --- |
 | Create an instructor account and login to that account. | |
 | View and search all courses. | |
@@ -31,12 +31,13 @@ The features that must be available for each user are outlined below.
 | Un-assign themselves from a course, which deletes the course details. | |
 
 ### STUDENT
-| Feature | 
+| Feature | Description |
 | --- | --- |
 | Create a student account and login to that account. | |
 | View all available courses. | |
 | Search for courses by course code, course name, or by date. | |
 | Enroll and unenroll from courses. | |
+
 
 ## DELIVERABLE 
 
