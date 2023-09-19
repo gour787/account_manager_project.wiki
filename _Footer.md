@@ -22,21 +22,21 @@ The features that must be available for each user are outlined below.
 | Delete accounts of instructors and students. | |
 
 ### INSTRUCTOR
-| Feature | Description |
-| --- | --- |
-| Create an instructor account and login to that account. | |
-| View and search all courses. | |
-| Assign themselves as an instructor to a course they would like to teach. | |
-| Add and edit the course days, course hours, course description, and course student capacity for the courses they are instructing. | |
-| Un-assign themselves from a course, which deletes the course details. | |
+| Feature |
+| --- |
+| Create an instructor account and login to that account. |
+| View and search all courses. |
+| Assign themselves as an instructor to a course they would like to teach. |
+| Add and edit the course days, course hours, course description, and course student capacity for the courses they are instructing. |
+| Un-assign themselves from a course, which deletes the course details. |
 
 ### STUDENT
-| Feature | Description |
-| --- | --- |
-| Create a student account and login to that account. | |
-| View all available courses. | |
-| Search for courses by course code, course name, or by date. | |
-| Enroll and unenroll from courses. | |
+| Feature | 
+| --- |
+| Create a student account and login to that account. |
+| View all available courses. |
+| Search for courses by course code, course name, or by date. |
+| Enroll and unenroll from courses. |
 
 
 ## DELIVERABLE 
