@@ -22,7 +22,7 @@ The features that must be available for each user are outlined below.
 | Delete accounts of instructors and students. | |
 
 ### INSTRUCTOR
-| Feature | Description |
+| Feature |
 | --- | --- |
 | Create an instructor account and login to that account. | |
 | View and search all courses. | |
@@ -31,19 +31,19 @@ The features that must be available for each user are outlined below.
 | Un-assign themselves from a course, which deletes the course details. | |
 
 ### STUDENT
-| Feature | Description |
+| Feature | 
 | --- | --- |
 | Create a student account and login to that account. | |
 | View all available courses. | |
 | Search for courses by course code, course name, or by date. | |
 | Enroll and unenroll from courses. | |
 
-## DELIVERABLE DUE DATES
+## DELIVERABLE 
 
-The project is divided into 3 incremental deliverables. Teams are required to complete UML class diagrams for each deliverable by the posted deadlines. The UML diagrams will be submitted through Brightspace. Teams are expected to have their deliverable completed for their deliverable presentation.
+The project is divided into 3 incremental deliverables. A UML class diagrams is designed prior to any deliverable. This is relevant towards the sprint goal.
 
 ### Deliverable 1
-In this deliverable, you must implement the user account management component and the admin functionality.
+In this deliverable, we implemented the user account management component and the admin functionality.
 The app must allow users to create user accounts via a sign-up page. Once the user logs in, they should see a second screen with the following message:
 Welcome ‘firstname/username’! You are logged in as ‘role’.
 To simplify the development, there will be a single pre-created admin account. You can use the username admin and the password admin123. You should be able to create as many instructor and student accounts as desired.
@@ -53,15 +53,15 @@ The admin functionality includes creating, editing, and deleting courses. The ad
 You can use Firebase or SQLite for database support. The TA will ask to see the updates in the database during the deliverable presentation.
 
 ### Deliverable 2
-In this deliverable, you must implement the instructor functionality.
+In this deliverable, we implemented the instructor functionality.
 The instructor user functionality includes viewing all courses and searching for specific ones. The instructor must be able to search using the course code and course name.
 If a course has no assigned instructor, the user may assign themselves to be the instructor of that course. If the course already has an instructor, the user is unable to assign themselves as instructor. For courses that they are instructing, the user can add and edit the course days, course hours, course description, and course student capacity. For example: I, an instructor user, search for the course code GYM101. Since there is no assigned instructor, I click a button to assign myself because I would like to teach that course. Now that I am the instructor of GYM101, I select Monday and Wednesday to be the course days. 9 00-10 00am on Mondays and 2 30-3 30pm on Wednesdays. I type a description and set the student capacity to 20. All of this information can be edited later if desired.
 For courses they are instructing, the user can also un-assign themselves. When the user un-assigns themselves, all information about the course is deleted. Once the instructor assigns themselves to a course, the course becomes available to the student users.
 
 ### Deliverable 3
-In this deliverable, you must implement the student functionality as well as finalize the entire application.
+In this deliverable, we implemented the student functionality as well as finalize the entire application.
 The student user functionality includes viewing all courses and searching for specific ones. The student must be able to search using the course code, course name, and day of the week. For example: I, a student user, want to see all courses offered on a Friday. Additionally, student users can view all the details of a course (days, hours, description, capacity).
 Another functionality is that student users can enroll into a course. If a student user attempts to enroll into a course that has conflicting hours with an already enrolled course, then the app must show a valid error message. For example: I, a student user, have already enrolled into ART202 on Tuesday at 10 00-11 30am. Then, when I try to enroll into BIO222 that is on Monday and Tuesday at 11 00am-12 00pm, the app will give me an error.
 Student users are also able to see a list of all courses that they have enrolled in. Finally, students are able to unenroll from a course.
 For the bonus, instructor users should be able to see a list of all student users who have enrolled into a course that they are instructing.
-The final report is included with this deliverable and must be submitted in Brightspace.
+
